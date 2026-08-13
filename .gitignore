@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+# Unused TxDOT CRIS source tables
+data_raw/*_charges_*.csv
+data_raw/*_damages_*.csv
+data_raw/*_endorsements_*.csv
+data_raw/*_person_*.csv
+data_raw/*_primaryperson_*.csv
+data_raw/*_restrictions_*.csv
+data_raw/*_unit_*.csv
+data_raw/*_manifest.xml
